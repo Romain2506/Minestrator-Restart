@@ -1,1 +1,1 @@
-frozen=0;seconds_remaining=21332
+frozen=0;seconds_remaining=17733
