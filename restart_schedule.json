@@ -1,7 +1,7 @@
 {
-  "next_restart_utc": "2026-12-03T23:00:01Z",
-  "next_restart_epoch": 1796338801,
-  "seconds_remaining": 86123,
-  "updated_utc": "2026-12-02T23:04:38Z",
-  "frozen": false
+  "next_restart_utc": null,
+  "next_restart_epoch": null,
+  "seconds_remaining": 0,
+  "updated_utc": "2026-12-03T00:01:48Z",
+  "frozen": true
 }
